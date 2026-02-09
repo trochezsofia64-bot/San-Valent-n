@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para vos 💖</title>
+
+  <!-- Fuente estilo carta -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Dancing Script', cursive;
+  background: linear-gradient(180deg, #8b0000, #ff0000);
+  color: white;
+  padding-top: 90px;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #b30000;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 5px;
+  z-index: 1000;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.1rem;
+}
+
+/* FRASE NEÓN */
+.frase-neon {
+  text-align: center;
+  margin: 20px auto;
+  font-size: 1.6rem;
+  color: white;
+  text-shadow: 0 0 5px #fff, 0 0 10px #ff4d4d, 0 0 20px #ff0000;
+}
+
+section {
+  background: rgba(255, 0, 0, 0.25);
+  margin: 22px auto;
+  width: 90%;
+  max-width: 520px;
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 14px;
+  color: white;
+}
+
+p {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  text-align: center;
+  color: white;
+}
+
+button {
+  display: block;
+  margin: 18px auto 0;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #b30000;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.oculto { display: none; margin-top: 14px; }
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: white;
+  font-size: 20px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 0.8; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* BARRA MEDIDOR */
+.barra {
+  width: 100%;
+  background: rgba(255,255,255,0.3);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.barra-interna {
+  height: 18px;
+  width: 0%;
+  background: white;
+}
+
+/* CARTA PARTIDA */
+.carta-partida {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.lado-corazones {
+  border: 2px dashed white;
+  padding: 18px;
+}
+
+.lado-corazones h3 {
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+/* CUADRO ONDAS */
+.ondas {
+  border: 2px solid gold;
+  padding: 20px;
+  border-radius: 30px;
+  box-shadow: 0 0 10px gold;
+}
+</style>
+</head>
+<body>
+
+  <nav>
+  <a href="#s1">💌</a>
+  <a href="#s5">❤️</a>
+  <a href="#s10">💖</a>
+  <a href="#s15">💘</a>
+</nav>
+
+<div class="frase-neon">No dejes que te amen menos, porque yo moriría por ti</div>
+
+  <!-- 1 -->
+  <section id="s1">
+    <h2>Desde que estás</h2>
+    <p>Mi vida no es igual desde que llegaste vos. Sos calma, risa y refugio.</p>
+  </section>
+
+  <!-- 2 -->
+  <section>
+    <h2>Mi mejor amigo</h2>
+    <p>Y aunque el título diga amigo, mi corazón siempre quiere decir un poco más.</p>
+  </section>
+
+  <!-- 3 -->
+  <section>
+    <h2>Lo que no digo</h2>
+    <button onclick="toggle(this)">Presioná acá</button>
+    <p class="oculto">Amo todo de ti.... eres tan perfecto.</p>
+  </section>
+
+  <!-- 4 -->
+  <section>
+    <h2>Tu sonrisa</h2>
+    <p>Amo verte sonreir y no hay sentimiento que explique como se estremece mi corazon contigo. </p>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <h2>Si supieras</h2>
+    <p>Cuántas veces te pienso al día… entenderías todo.</p>
+  </section>
+
+  <!-- 6 -->
+  <section>
+    <h2>Abrazo pendiente</h2>
+    <p>Te debo uno largo, de esos que curan todo y unos besotes tambien.</p>
+  </section>
+
+  <!-- 7 -->
+  <section>
+    <h2>Contigo</h2>
+    <p>Las cosas simples se sienten especiales.</p>
+  </section>
+
+  <!-- 8 -->
+  <section>
+    <h2>Promesa</h2>
+    <p>Siempre voy a estar para vos, incluso cuando no sepa cómo decir lo que siento.</p>
+  </section>
+
+  <!-- 9 -->
+  <section>
+    <h2>Celos bonitos</h2>
+    <p>No los digo… pero existen 😌</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="s10">
+    <h2>Vos y yo</h2>
+    <p>Eres mi prioridad, el hombre que mas amo y me importas demasiado.</p>
+  </section>
+
+  <!-- 11 -->
+  <section>
+    <h2>Mi lugar seguro</h2>
+    <p>Hablar contigo siempre me calma.</p>
+  </section>
+
+  <!-- 12 -->
+  <section>
+    <h2>Si algún día</h2>
+    <p>Te das cuenta de que gira en mi cabeza prometo no huir, es que aveces la pena me mata pero las acciones dicen mas que las palabras.</p>
+  </section>
+
+  <!-- 13 -->
+  <section>
+    <h2>San Valentín</h2>
+    <p>No sos mi novio… pero sos mi persona favorita y te amooooo mi chinito.</p>
+  </section>
+
+  <!-- 14 -->
+  <section>
+    <h2>Amor</h2>
+    <p>Te amo con el alma porque mi corazon algun dia dejara de latir,mientras que mi alma seguira persiguiendo la tuya donde sea que estemos.</p>
+  </section>
+
+  <!-- 15 -->
+  <section id="s15">
+    <h2>Para terminar</h2>
+    <p>Gracias por existir y quedarte conmigo,lo amo demasiado.</p>
+  </section>
+
+  <script>
+    function toggle(btn) {
+      const p = btn.nextElementSibling;
+      p.style.display = p.style.display === 'block' ? 'none' : 'block';
+    }
+
+    // corazones flotando
+    setInterval(() => {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerText = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = Math.random() * 10 + 15 + 'px';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }, 500);
+  </script>
+
+  <!-- ======= 15 CARTITAS EXTRA ======= -->
+
+  <!-- 16 -->
+  <section>
+    <h2>Cartita #1</h2>
+    <p>Si el amor se pudiera medir, el mío por vos no entraría en ningún número.</p>
+    <button onclick="alert('Te quiero más de lo que imaginas 💗')">Contar amor</button>
+  </section>
+
+  <!-- 17 -->
+  <section>
+    <h2>Cartita #2</h2>
+    <p>Te pienso cuando me río sola… y sí, siempre sos vos.</p>
+  </section>
+
+  <!-- 18 -->
+  <section>
+    <h2>Nota secreta</h2>
+    <button onclick="toggle(this)">Abrir nota 💌</button>
+    <p class="oculto">No sos casualidad en mi vida, sos destino disfrazado.</p>
+  </section>
+
+  <!-- 19 -->
+  <section>
+    <h2>Cartita #3</h2>
+    <p>Mi día mejora solo con hablarte un ratito.</p>
+  </section>
+
+  <!-- 20 -->
+  <section>
+    <h2>Medidor de amor</h2>
+    <button onclick="alert('Nivel de amor: infinito ♾️')">Medir</button>
+  </section>
+
+  <!-- 21 -->
+  <section>
+    <h2>Cartita #4</h2>
+    <p>Me da miedo perderte deseo que estemos juntitos toda la vida</p>
+  </section>
+
+  <!-- 22 -->
+  <section>
+    <h2>Nota sincera</h2>
+    <p>Si algún día te sientes mal siempre estare aqui para ti.</p>
+  </section>
+
+  <!-- 23 -->
+  <section>
+    <h2>Cartita #5</h2>
+    <p>Me gustás en silencio, pero el corazón hace demasiado ruido.</p>
+  </section>
+
+  <!-- 24 -->
+  <section>
+    <h2>Botón del amor</h2>
+    <button onclick="alert('Si es lo que te estas preguntando... me encantas 😳')">No tocar</button>
+  </section>
+
+  <!-- 25 -->
+  <section>
+    <h2>Cartita #6</h2>
+    <p>Con vos, hasta los días normales se sienten especiales.</p>
+  </section>
+
+  <!-- 26 -->
+  <section>
+    <h2>Nota de madrugada</h2>
+    <p>Sos el último pensamiento antes de dormir.</p>
+  </section>
+
+  <!-- 27 -->
+  <section>
+    <h2>My love</h2>
+    <p>No te prometo todo, pero si mi amor real y sincero.</p>
+  </section>
+
+  <!-- 28 -->
+  <section>
+    <h2>0 secretos</h2>
+    <button onclick="toggle(this)">Descubrir 💞</button>
+    <p class="oculto">Te amo de aqui a la luna</p>
+  </section>
+
+  <!-- 29 -->
+  <section>
+    <h2>Cartita</h2>
+    <p>Me enamoré de tu forma de ser sin darme cuenta.</p>
+  </section>
+
+  <!-- 30 -->
+  <section>
+    <h2>Última cartita</h2>
+    <p>hoy somos nosotros, y ojalá mañana y siempre seamos nosotros.</p>
+  </section>
+
+
+
+<!-- ======= NUEVAS SECCIONES SAN VALENTÍN ======= -->
+
+<!-- MEDIDOR CON BARRA -->
+<section>
+  <h2>Medidor de amor</h2>
+  <div class="barra"><div class="barra-interna" id="barraAmor"></div></div>
+  <button onclick="llenarAmor()">Tocar 💗</button>
+</section>
+
+<!-- LLUVIA DE MENSAJES -->
+<section>
+  <h2>Decírtelo</h2>
+  <button onclick="lluvia()">Soltarlo</button>
+</section>
+
+<!-- CARTA PARTIDA -->
+<section class="carta-partida">
+  <div class="lado-corazones">
+    <h3>❤️ Feliz San Valentín ❤️</h3>
+    <p>💖 💖 💖 💖 💖</p>
+  </div>
+  <div>
+    <p style="text-shadow:0 0 6px #fff;">
+      No sos solo mi mejor amigo,
+      sos la persona que quiero elegir
+      todos los días.
+    </p>
+  </div>
+</section>
+
+<!-- CUADRO ONDAS -->
+<section class="ondas">
+  <p>
+    Si el amor tuviera forma,
+    tendría tu nombre.
+  </p>
+</section>
+
+<script>
+let progreso = 0;
+function llenarAmor(){
+  if(progreso < 100){
+    progreso += 10;
+    document.getElementById('barraAmor').style.width = progreso + '%';
+    if(progreso === 100){ alert('Te amo ❤️'); }
+  }
+}
+
+function lluvia(){
+  alert('Eres mi todo');
+}
+</script>
+
+<!-- ======= SECCIONES ULTRA INTERACTIVAS ======= -->
+
+<!-- BOTÓN DE LATIDOS -->
+<section>
+  <h2>Mi corazón cuando pienso en tí</h2>
+  <div id="latido" style="
+    width:80px;
+    height:80px;
+    background:#b30000;
+    margin:20px auto;
+    transform: rotate(45deg);
+    position: relative;
+  ">
+    <div style="width:80px;height:80px;background:#b30000;border-radius:50%;position:absolute;top:-40px;"></div>
+    <div style="width:80px;height:80px;background:#b30000;border-radius:50%;position:absolute;left:-40px;"></div>
+  </div>
+  <button onclick="latir()">Hacé latir 💓</button>
+</section>
+
+<!-- BURBUJAS DE AMOR -->
+<section>
+  <h2>Lo que siento por vos</h2>
+  <button onclick="burbujas()">Tocame ✨</button>
+</section>
+
+<!-- RULETA DEL AMOR -->
+<section>
+  <h2>Ruleta del amor "Girar varias veces"</h2>
+  <button onclick="ruleta()">Girar 🎡</button>
+  <p id="resultadoRuleta" style="margin-top:15px;font-size:1.4rem;"></p>
+</section>
+
+<!-- MENSAJE QUE APARECE Y DESAPARECE -->
+<section>
+  <h2>Un secreto rápido</h2>
+  <button onclick="flash()">Ver 👀</button>
+  <p id="flashMsg" style="display:none;margin-top:15px;">Me haces falta incluso cuando estás.</p>
+</section>
+
+<!-- CONFESIÓN FINAL AUTOMÁTICA -->
+<section>
+  <h2>Solo una cosa más…</h2>
+  <p id="finalAuto"></p>
+</section>
+
+<script>
+/* LATIDO */
+function latir(){
+  const h = document.getElementById("latido");
+  h.animate([
+    { transform: "scale(1) rotate(45deg)" },
+    { transform: "scale(1.3) rotate(45deg)" },
+    { transform: "scale(1) rotate(45deg)" }
+  ], {
+    duration: 600,
+    iterations: 3
+  });
+}
+
+/* BURBUJAS */
+function burbujas(){
+  for(let i=0;i<8;i++){
+    const b = document.createElement("div");
+    b.innerText = "lo amo💗";
+    b.style.position = "fixed";
+    b.style.left = Math.random()*90 + "vw";
+    b.style.bottom = "0";
+    b.style.fontSize = "24px";
+    b.style.animation = "floatUp 4s linear forwards";
+    document.body.appendChild(b);
+    setTimeout(()=>b.remove(),4000);
+  }
+}
+
+/* RULETA */
+const frases = [
+  "Te amo",
+  "Eres mi todo",
+  "Me encantas",
+  "Siempre vos",
+  "Mi lugar seguro",
+  "Mi persona favorita"
+];
+function ruleta(){
+  const r = frases[Math.floor(Math.random()*frases.length)];
+  document.getElementById("resultadoRuleta").innerText = r;
+}
+
+/* FLASH */
+function flash(){
+  const m = document.getElementById("flashMsg");
+  m.style.display = "block";
+  setTimeout(()=>m.style.display="none",2000);
+}
+
+/* TEXTO AUTOMÁTICO FINAL */
+const textoFinal = "No sé cómo explicarlo… pero amarte se siente como hogar.";
+let f = 0;
+function escribirFinal(){
+  if(f < textoFinal.length){
+    document.getElementById("finalAuto").innerHTML += textoFinal.charAt(f);
+    f++;
+    setTimeout(escribirFinal,70);
+  }
+}
+escribirFinal();
+</script>
+<!-- ===== FINAL INTENSO SAN VALENTÍN ===== -->
+
+
+<!-- BOTÓN LLUVIA DE TE AMO -->
+<section style="text-align:center; padding-bottom:40px;">
+  <button onclick="lluviaTeAmo()"
+    style="padding:10px 22px;
+           border:2px solid #b30000;
+           background:white;
+           color:#b30000;
+           border-radius:25px;">
+    Soltar lo que siento 💌
+  </button>
+</section>
+
+<!-- CONFESIÓN AUTOMÁTICA -->
+<section id="confesionFinal"
+  style="display:none; text-align:center; padding:40px;">
+  <p style="font-size:1.4rem; color:#b30000;">
+    No sos solo mi mejor amigo.<br>
+    Sos la persona que mi corazón eligió.
+  </p>
+</section>
+
+<!-- BOTÓN EXPLOSIÓN FINAL -->
+<section style="text-align:center; padding-bottom:60px;">
+  <button onclick="explosionFinal()"
+    style="padding:12px 28px;
+           background:#b30000;
+           color:white;
+           border:none;
+           border-radius:30px;">
+    Sentirlo todo 💥❤️
+  </button>
+</section>
+
+<style>
+.teamo {
+  position: fixed;
+  bottom: 0;
+  font-size: 20px;
+  animation: flotar 3s linear forwards;
+  color:#b30000;
+}
+
+@keyframes flotar {
+  from { transform: translateY(0); opacity:1; }
+  to { transform: translateY(-100vh); opacity:0; }
+}
+
+.explosion-heart {
+  position: fixed;
+  font-size: 26px;
+  animation: explode 1.8s ease-out forwards;
+}
+
+@keyframes explode {
+  to {
+    transform: translate(var(--x), var(--y)) scale(1.5);
+    opacity:0;
+  }
+}
+</style>
+
+<script>
+
+
+function lluviaTeAmo(){
+  for(let i=0;i<20;i++){
+    const t = document.createElement("div");
+    t.className="teamo";
+    t.innerText="Te amo ❤️";
+    t.style.left=Math.random()*100+"vw";
+    document.body.appendChild(t);
+    setTimeout(()=>t.remove(),3000);
+  }
+}
+
+function explosionFinal(){
+  for(let i=0;i<40;i++){
+    const h=document.createElement("div");
+    h.className="explosion-heart";
+    h.innerText="❤️";
+    h.style.left="50vw";
+    h.style.top="50vh";
+    h.style.setProperty("--x",(Math.random()*400-200)+"px");
+    h.style.setProperty("--y",(Math.random()*400-200)+"px");
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),1800);
+  }
+}
+
+window.addEventListener("scroll",()=>{
+  if(window.innerHeight+window.scrollY>=document.body.offsetHeight-30){
+    document.getElementById("confesionFinal").style.display="block";
+  }
+});
+</script>
+
+</body>
+</html>
+
+
